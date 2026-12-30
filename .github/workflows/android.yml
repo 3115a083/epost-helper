@@ -24,6 +24,7 @@ jobs:
       - run: gradle --no-daemon --stacktrace assembleDebug
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
+          retention-days: 3
           name: epost-helper-debug
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
